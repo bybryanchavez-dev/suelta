@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Suelta</title>
+  <meta name="description" content="Escribe lo que llevas dentro, elige para quién es y déjalo ir. Privada: nada sale de tu dispositivo.">
+  <meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1B1D" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Suelta">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta property="og:title" content="Suelta">
+  <meta property="og:description" content="Write what you're carrying. Choose who it's for. Then let it go.">
+  <meta property="og:image" content="icons/maskable-512.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="sidebar" aria-label="Suelta">
+      <div class="brand">
+        <img src="icons/icon-192.png" alt="" width="30" height="30">
+        <span>Suelta</span>
+      </div>
+      <nav class="side-nav" id="side-nav"></nav>
+      <div class="side-foot">
+        <button class="install-pill" id="side-install" hidden></button>
+        <button class="side-link" id="side-settings"></button>
+        <p class="privacy-note" id="side-privacy"></p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar" id="topbar">
+        <div class="topbar-title" id="topbar-title"></div>
+        <div class="topbar-actions">
+          <button class="install-pill" id="top-install" hidden></button>
+          <button class="icon-btn" id="top-new" aria-label=""></button>
+          <button class="icon-btn" id="top-settings" aria-label=""></button>
+        </div>
+      </header>
+
+      <section class="view view-write" id="view-write" hidden>
+        <div class="compose">
+          <div class="compose-head">
+            <p class="date" id="compose-date"></p>
+            <h1 class="title" id="compose-title"></h1>
+          </div>
+          <div class="feelings" id="feelings" role="group"></div>
+          <div class="paper" id="paper">
+            <div id="voice-chip-slot"></div>
+            <textarea id="editor" spellcheck="true" autocapitalize="sentences"></textarea>
+          </div>
+        </div>
+        <div class="composebar-wrap">
+          <div class="composebar glass" id="composebar">
+            <button class="bar-btn" id="btn-dictate"></button>
+            <button class="bar-btn" id="btn-record"></button>
+            <span class="bar-sep" aria-hidden="true"></span>
+            <span class="words" id="words"></span>
+            <button class="send-btn" id="btn-send"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="view view-drafts" id="view-drafts" hidden></section>
+
+      <section class="view view-sea" id="view-sea" hidden>
+        <canvas id="sea-canvas" aria-hidden="true"></canvas>
+        <div class="sea-text">
+          <h1 class="title" id="sea-title"></h1>
+          <p id="sea-sub"></p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="tabbar glass" id="tabbar"></nav>
+  </div>
+
+  <div class="modal-root" id="modal-root"></div>
+
+  <div class="ceremony" id="ceremony" hidden>
+    <canvas id="ceremony-canvas" aria-hidden="true"></canvas>
+    <div class="farewell" id="farewell" aria-live="polite"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:24px;font-family:system-ui">Suelta necesita JavaScript. · Suelta needs JavaScript.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
