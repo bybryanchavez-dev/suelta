@@ -17,3 +17,7 @@ DerivedData/
 
 # Grabaciones de trabajo
 .rec/
+
+# La carpeta de iconos de la web no es un archivo Icon de macOS
+!web/icons/
+!web/icons/**
