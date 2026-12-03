@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://bybryanchavez-dev.github.io/suelta/"><b>Abrir en iPhone, Android o la web</b></a> ·
   <a href="../../releases/latest"><b>Descargar para Mac</b></a> ·
   <a href="README.md">English</a> ·
   Gratis y de código abierto (GPL v3)
@@ -63,7 +64,17 @@ El envío es simbólico: **nadie recibe nada**. La carta se borra de tu Mac en e
 - Al soltar una carta se borran su texto y su audio. Si va al mar, solo queda su silueta, sin palabras.
 - El dictado usa el reconocimiento de voz de macOS y, cuando el Mac lo permite, funciona sin conexión.
 
-## Instalar
+## Úsala en iPhone, iPad, Android o cualquier ordenador
+
+Abre **[bybryanchavez-dev.github.io/suelta](https://bybryanchavez-dev.github.io/suelta/)** y añádela a tu pantalla de inicio. Se abre como una app y funciona sin internet.
+
+- **iPhone / iPad (Safari):** toca **Compartir › Añadir a pantalla de inicio**.
+- **Android (Chrome):** toca **⋮ › Instalar app** (o **Añadir a pantalla de inicio**).
+- **Ordenador (Chrome, Edge):** usa el icono de instalar en la barra de direcciones.
+
+La versión web no tiene servidor: cada carta se cifra con su propia clave y se guarda solo en tu navegador (IndexedDB). Al soltarla se sobrescribe y se borra junto con su clave. Los navegadores no garantizan el borrado físico del almacenamiento, y si borras los datos del navegador también se borran tus cartas. Para dictar, usa el micrófono de tu teclado: el dictado del sistema no pasa por Suelta.
+
+## Instalar en Mac
 
 **Requisitos:** macOS 26 (Tahoe) o posterior.
 
@@ -103,15 +114,15 @@ La app está hecha en **Swift y SwiftUI**, sin dependencias externas. Las animac
 | `Sources/` | Código de la app |
 | `Resources/` | Icono, sonidos e `Info.plist` |
 | `installer/` | Instalador `.pkg` con selección de idioma |
+| `web/` | Versión web (PWA), publicada con GitHub Pages desde la rama `gh-pages` |
 | `docs/` | Imágenes de este README |
 
 ## Hoja de ruta
 
-Por ahora Suelta funciona en **Mac**. La idea es llevarla también a:
+Suelta funciona como app nativa de **Mac** y como **app web** instalable. Lo siguiente:
 
-- [ ] **iPhone y iPad**: gran parte del código SwiftUI se puede reutilizar.
-- [ ] **Android**
-- [ ] **Windows**
+- [x] **iPhone, iPad, Android y Windows** con la [versión web](https://bybryanchavez-dev.github.io/suelta/) (instalable y sin conexión).
+- [ ] App nativa para iPhone y iPad: gran parte del código SwiftUI se puede reutilizar.
 - [ ] Más idiomas y más frases.
 
 ¿Quieres ayudar? Lee [CONTRIBUTING.md](CONTRIBUTING.md).

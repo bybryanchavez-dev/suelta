@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://bybryanchavez-dev.github.io/suelta/"><b>Open on iPhone, Android or the web</b></a> ·
   <a href="../../releases/latest"><b>Download for Mac</b></a> ·
   <a href="README.es.md">Español</a> ·
   Free and open source (GPL v3)
@@ -56,7 +57,17 @@ Nothing is actually sent. **No one receives anything**, and the letter is erased
 - Letting a letter go deletes its text and audio. If it goes to the sea, only its silhouette remains, with no words.
 - Dictation uses macOS speech recognition and runs on-device whenever your Mac supports it.
 
-## Install
+## Use it on iPhone, iPad, Android or any computer
+
+Open **[bybryanchavez-dev.github.io/suelta](https://bybryanchavez-dev.github.io/suelta/)** and add it to your home screen. It opens like an app and works offline.
+
+- **iPhone / iPad (Safari):** tap **Share › Add to Home Screen**.
+- **Android (Chrome):** tap **⋮ › Install app** (or **Add to Home screen**).
+- **Computer (Chrome, Edge):** use the install icon in the address bar.
+
+The web version has no server: letters are encrypted with their own key and stored only in your browser (IndexedDB). Letting one go overwrites and deletes it, along with its key. Browsers can't guarantee physical erasure of storage, and clearing your browser data also erases your letters. To dictate, use your keyboard's microphone; system dictation never passes through Suelta.
+
+## Install on Mac
 
 **Requires** macOS 26 (Tahoe) or later.
 
@@ -96,15 +107,15 @@ Suelta is written in **Swift and SwiftUI** with no third-party dependencies. The
 | `Sources/` | App code |
 | `Resources/` | Icon, sounds and `Info.plist` |
 | `installer/` | `.pkg` installer with language selection |
+| `web/` | Web version (PWA), published with GitHub Pages from the `gh-pages` branch |
 | `docs/` | Images used in this README |
 
 ## Roadmap
 
-Suelta runs on **Mac** today. The plan is to bring it to:
+Suelta runs as a native **Mac** app and as an installable **web app**. Next:
 
-- [ ] **iPhone and iPad**: much of the SwiftUI code can be reused.
-- [ ] **Android**
-- [ ] **Windows**
+- [x] **iPhone, iPad, Android and Windows** through the [web version](https://bybryanchavez-dev.github.io/suelta/) (installable, works offline).
+- [ ] Native iPhone and iPad app: much of the SwiftUI code can be reused.
 - [ ] More languages and more quotes.
 
 Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
